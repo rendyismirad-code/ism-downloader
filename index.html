@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7652d6">
+  <title>Ism-Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="brand">
+      <div class="logo">↓</div>
+      <span>Ism<span class="purple">-Downloader</span></span>
+    </div>
+    <div class="no-ads">● No Ads</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">SIMPLE · PRIVATE · FREE</div>
+
+      <h1>
+        Download video<br>
+        <span>dengan mudah.</span>
+      </h1>
+
+      <p class="description">
+        Simpan video favoritmu dari sumber yang mengizinkan
+        pengunduhan. Tanpa iklan dan tanpa login.
+      </p>
+
+      <div class="download-box">
+        <h2>Mulai Download</h2>
+
+        <label for="videoUrl">Link video</label>
+
+        <div class="input-group">
+          <input type="url" id="videoUrl"
+            placeholder="https://example.com/video.mp4">
+          <button id="pasteBtn">Tempel</button>
+        </div>
+
+        <div class="settings">
+          <div>
+            <label for="quality">Kualitas video</label>
+            <select id="quality">
+              <option value="original">Original</option>
+              <option value="360p">360p</option>
+              <option value="480p">480p</option>
+              <option value="720p">720p</option>
+              <option value="1080p">1080p</option>
+              <option value="1440p">1440p</option>
+            </select>
+          </div>
+
+          <div class="format">
+            <small>FORMAT</small>
+            <strong>MP4</strong>
+          </div>
+        </div>
+
+        <button id="downloadBtn" class="download-btn">
+          Download Video <span>↓</span>
+        </button>
+
+        <p id="status" class="status">
+          Masukkan link video untuk memulai.
+        </p>
+      </div>
+
+      <div class="features">
+        <div class="feature">
+          <span>◇</span>
+          <div><b>Privasi</b><small>Tanpa login</small></div>
+        </div>
+        <div class="feature">
+          <span>✧</span>
+          <div><b>No Ads</b><small>Tanpa iklan</small></div>
+        </div>
+        <div class="feature">
+          <span>⌁</span>
+          <div><b>Simple</b><small>Mudah digunakan</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ism-Downloader</p>
+    <p>Download konten yang diizinkan pemiliknya.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
